@@ -8,5 +8,7 @@
 ## AesEncryptor class
 * Removed function "void SetPaddingMode(System.Security.Cryptography.PaddingMode mode)".
 * Added property "System.Security.Cryptography.PaddingMode PaddingMode { get; set; }".
+* Added property byte[] Key { get; }
+* Added property byte[] IVec { get; }
 * Removed default constructor.
 * Added constructor "AesEncryptor(AesEncryptionType type)" with default type value "AesEncryptionType.Aes128Bits".
