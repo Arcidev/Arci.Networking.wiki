@@ -3,10 +3,10 @@
 
 ## PacketBuilder class
 * Newly added class.
-* Represents builder for packet. Class allows to write with builder everything that is possible to write to Packet.
+* Represents builder for packet. Class allows to use all writing methods that Packet class has.
 
 ## AesEncryptor class
-* Removed methpd "byte[] Encrypt(string)".
+* Removed method "byte[] Encrypt(string)".
 * Added method "byte[] Encrypt(string, Encoding)" with default encoding value "null" (ASCII will be used in case of null).
 * Added method "string Decrypt(byte[], Encoding)" with default encoding value "null" (ASCII will be used in case of null).
 * Method "byte[] Decrypt(string)" marked as obsolete.
