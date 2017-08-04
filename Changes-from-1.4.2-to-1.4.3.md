@@ -18,4 +18,4 @@
 * Added method "string ReadString(Encoding)" with default encoding value "null" (ASCII will be used in case of null).
 
 ## Packet class
-* Added method "PacketBuilder Builder()"
+* Added method "PacketBuilder Builder()".
