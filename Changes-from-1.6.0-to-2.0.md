@@ -6,8 +6,7 @@
 
 ## PacketSerializer class
 * Newly added class to allow serialization of objects which have PacketClassAttribute.
-* Added new method "void ClearUnflushedBits()".
-* Class provides extension method methods ToPacket() and FromPacket<T>() to serialize/deserialize an object.
+* Class provides extension methods ToPacket() and FromPacket<T>() to serialize/deserialize an object.
 
 ## ByteBuffer class
 * Added methods to write and read PacketGuid without providing an order of bytes.
